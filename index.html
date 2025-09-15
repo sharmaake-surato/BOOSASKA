@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diiwaangelinta Canshuurta</title>
+  <link rel="stylesheet" href="stle.css">
+  <script src="javascript.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>📌 Diiwaangelinta Canshuurta</h1>
+  </header>
+
+  <div class="container">
+    <form id="taxForm" action="save_tax.php" method="POST">
+      <label>Magaca Qaadaha:</label>
+      <input type="text" name="collector" required>
+
+      <label>Goobta:</label>
+      <input type="text" name="location">
+
+      <label>Lacagta:</label>
+      <input type="number" step="0.01" name="amount" required>
+
+      <label>Taariikhda:</label>
+      <input type="date" name="date" required>
+
+      <button type="submit">✔ Kaydi</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>Tax Management System © 2025</p>
+  </footer>
+</body>
+</html>
